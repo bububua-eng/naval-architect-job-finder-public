@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Find Naval Architect Jobs — By Abdul Manaf M N</title>
+  <meta name="description" content="Curated open roles in India and worldwide across ship design, class societies, PSUs, shipyards, and offshore. Updated every morning with link verification." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f8fb;
+      --bg-card: #ffffff;
+      --bg-soft: #eef4f8;
+      --border: #d7e3ed;
+      --border-strong: #b9cee0;
+      --ink: #071421;
+      --ink-2: #243b53;
+      --muted: #52697f;
+      --ocean: #063c69;
+      --ocean-hover: #084f88;
+      --ocean-ink: #ffffff;
+      --chip-bg: #e7f0f7;
+      --chip-ink: #12293f;
+      --chip-on: #071421;
+      --chip-on-ink: #ffffff;
+      --ok-bg: #dcfce7;
+      --ok-ink: #166534;
+      --warn-bg: #fef3c7;
+      --warn-ink: #92400e;
+      --info-bg: #e0f2fe;
+      --info-ink: #075985;
+      --psu-bg: #ffe4ea;
+      --psu-ink: #9f1239;
+      --shadow-float: 0 18px 42px rgba(10, 40, 68, 0.08), 0 2px 10px rgba(10, 40, 68, 0.04);
+      --shadow-card: 0 1px 2px rgba(6, 29, 52, 0.04);
+      --shadow-card-hover: 0 10px 26px rgba(6, 48, 84, 0.10);
+      --dock-bg: rgba(255, 255, 255, 0.88);
+    }
+    :root[data-theme="dark"] {
+      --bg: #040911;
+      --bg-card: #0a1422;
+      --bg-soft: #0e1c2f;
+      --border: #193049;
+      --border-strong: #274a6e;
+      --ink: #f0f6fc;
+      --ink-2: #cfe2f3;
+      --muted: #8ea9c3;
+      --ocean: #38a8e8;
+      --ocean-hover: #5bbbf0;
+      --ocean-ink: #041321;
+      --chip-bg: #112438;
+      --chip-ink: #d6e9fa;
+      --chip-on: #f0f6fc;
+      --chip-on-ink: #041321;
+      --ok-bg: rgba(16, 185, 129, 0.2);
+      --ok-ink: #6ee7b7;
+      --warn-bg: rgba(245, 158, 11, 0.2);
+      --warn-ink: #fcd34d;
+      --info-bg: rgba(56, 189, 248, 0.18);
+      --info-ink: #bae6fd;
+      --psu-bg: rgba(244, 63, 94, 0.2);
+      --psu-ink: #fda4af;
+      --shadow-float: 0 16px 40px rgba(0, 0, 0, 0.55);
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-card-hover: 0 12px 30px rgba(0, 0, 0, 0.52);
+      --dock-bg: rgba(10, 20, 34, 0.92);
+    }
+
+    * { box-sizing: border-box; min-width: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      transition: background 0.45s ease, color 0.35s ease;
+      overflow-x: clip;
+    }
+    a { color: inherit; }
+
+    /* ===== PHOTOREALISTIC OCEAN HORIZON HERO ===== */
+    .horizon-hero {
+      position: relative;
+      overflow: hidden;
+      height: clamp(320px, 46vh, 410px);
+      background: #1b4368;
+      user-select: none;
+    }
+    .sky {
+      position: absolute;
+      left: 0; right: 0; top: 0;
+      height: 55.5%;
+      overflow: hidden;
+      transition: opacity 0.95s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .sky-day {
+      background: linear-gradient(180deg,
+        #1e4266 0%,
+        #356085 28%,
+        #688ca6 54%,
+        #a8b5b9 70%,
+        #e5bc96 84%,
+        #f9994a 95%,
+        #f77d24 100%
+      );
+      opacity: 1;
+      z-index: 1;
+    }
+    .sky-night {
+      background: linear-gradient(180deg,
+        #02060f 0%,
+        #050f21 34%,
+        #0b1f3b 64%,
+        #133054 84%,
+        #1d426c 96%,
+        #234c78 100%
+      );
+      opacity: 0;
+      z-index: 2;
+    }
+    :root[data-theme="dark"] .sky-day { opacity: 0; }
+    :root[data-theme="dark"] .sky-night { opacity: 1; }
+
+    /* Celestial Layer (strictly clipped at horizon line) */
+    .celestial {
+      position: absolute;
+      left: 0; right: 0; top: 0;
+      height: 55.5%;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .sun-group {
+      position: absolute;
+      left: 50%;
+      bottom: 8px;
+      width: 38px;
+      height: 38px;
+      transform: translate(-50%, 0);
+      opacity: 1;
+      transition: transform 1.35s cubic-bezier(0.28, 0.85, 0.35, 1), opacity 0.9s ease;
+    }
+    :root[data-theme="dark"] .sun-group {
+      transform: translate(-50%, -260px);
+      opacity: 0;
+    }
+    .sun-bloom {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 440px; height: 210px;
+      transform: translate(-50%, -44%);
+      background: radial-gradient(ellipse 50% 62% at 50% 56%,
+        rgba(255, 252, 224, 0.96) 0%,
+        rgba(255, 200, 96, 0.72) 18%,
+        rgba(255, 130, 38, 0.38) 44%,
+        rgba(255, 110, 30, 0.1) 70%,
+        transparent 100%
+      );
+    }
+    .sun-disc {
+      position: relative;
+      width: 38px; height: 38px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 50% 48%, #fffef2 0%, #fff0a8 56%, #ffae36 100%);
+      box-shadow: 0 0 24px 8px rgba(255, 198, 82, 0.82), 0 0 64px 20px rgba(255, 130, 34, 0.42);
+    }
+    .moon-group {
+      position: absolute;
+      left: 50%;
+      bottom: 12px;
+      width: 36px; height: 36px;
+      transform: translate(-50%, 78px);
+      opacity: 0;
+      transition: transform 1.35s cubic-bezier(0.22, 0.9, 0.32, 1), opacity 0.95s ease;
+    }
+    :root[data-theme="dark"] .moon-group {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+    .moon-bloom {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 360px; height: 170px;
+      transform: translate(-50%, -48%);
+      background: radial-gradient(ellipse 46% 68% at 50% 54%,
+        rgba(216, 236, 255, 0.42) 0%,
+        rgba(125, 178, 235, 0.2) 40%,
+        transparent 76%
+      );
+    }
+    .moon-disc {
+      position: relative;
+      width: 36px; height: 36px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 38% 34%, #ffffff 0%, #e7f0fb 56%, #b2c8e0 100%);
+      box-shadow: 0 0 22px 6px rgba(196, 224, 255, 0.52), 0 0 56px 15px rgba(118, 170, 230, 0.26);
+      overflow: hidden;
+    }
+    .moon-disc::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 64% 38%, rgba(110,136,168,0.34) 0%, transparent 24%),
+        radial-gradient(circle at 33% 66%, rgba(105,132,162,0.28) 0%, transparent 20%),
+        radial-gradient(circle at 52% 74%, rgba(115,140,170,0.22) 0%, transparent 15%);
+    }
+
+    /* Snow-like stars rising softly from the bottom horizon */
+    .stars-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.85s ease;
+    }
+    :root[data-theme="dark"] .stars-layer { opacity: 1; }
+    .star-flake {
+      position: absolute;
+      bottom: -6px;
+      border-radius: 999px;
+      background: #eef6ff;
+      box-shadow: 0 0 4px rgba(205, 232, 255, 0.78);
+      opacity: 0;
+    }
+    :root[data-theme="dark"] .star-flake {
+      animation: starRise var(--dur, 10s) linear var(--delay, 0s) infinite;
+    }
+    @keyframes starRise {
+      0% { transform: translate3d(0, 0, 0) scale(0.7); opacity: 0; }
+      12% { opacity: var(--maxA, 0.9); }
+      52% { transform: translate3d(var(--sway, 12px), -110px, 0) scale(1); opacity: calc(var(--maxA, 0.9) * 0.65); }
+      85% { opacity: var(--maxA, 0.9); }
+      100% { transform: translate3d(calc(var(--sway, 12px) * -0.6), -230px, 0) scale(0.85); opacity: 0; }
+    }
+
+    /* Razor-sharp animated real sea canvas */
+    #sea {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      top: 55.5%;
+      width: 100%; height: 44.5%;
+      z-index: 4;
+      pointer-events: none;
+    }
+    #horizon-line {
+      position: absolute;
+      left: 0; right: 0;
+      top: calc(55.5% - 1px);
+      height: 1.5px;
+      z-index: 5;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(255,215,175,0.16), rgba(255,240,205,0.52), rgba(255,215,175,0.16));
+    }
+    :root[data-theme="dark"] #horizon-line {
+      background: linear-gradient(90deg, rgba(95,140,190,0.14), rgba(185,220,255,0.42), rgba(95,140,190,0.14));
+    }
+
+    /* Realistic Cargo Carrier seated IN the sea */
+    .horizon-ship {
+      position: absolute;
+      left: 0;
+      bottom: calc(44.5% - 11px);
+      width: 124px;
+      z-index: 6;
+      pointer-events: none;
+    }
+    .ship-bob { transform-origin: 50% 82%; display: block; width: 100%; height: auto; overflow: visible; }
+    @keyframes shipSail {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(calc(100vw + 160px)); }
+    }
+    @keyframes shipBob {
+      0%, 100% { transform: translateY(0px) rotate(-0.35deg); }
+      50% { transform: translateY(-1.2px) rotate(0.4deg); }
+    }
+    @keyframes navBlink {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+    .nav-blink { animation: navBlink 1.8s ease-in-out infinite; }
+    .paused .horizon-ship, .paused .ship-bob, .paused .star-flake, .paused .nav-blink {
+      animation-play-state: paused !important;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .horizon-ship { animation: shipSail 46s linear infinite; }
+      .ship-bob { animation: shipBob 4.2s ease-in-out infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .horizon-ship { left: 22%; }
+    }
+
+    /* ===== SEAMLESS HERO -> CLEAN WHITE / DARK PAGE TRANSITION ===== */
+    .hero-fade {
+      position: absolute;
+      left: 0; right: 0; bottom: -1px;
+      height: 152px;
+      z-index: 7;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(244, 248, 251, 0) 0%,
+        rgba(218, 234, 244, 0.08) 22%,
+        rgba(226, 239, 247, 0.24) 44%,
+        rgba(235, 244, 249, 0.50) 64%,
+        rgba(241, 247, 250, 0.80) 82%,
+        rgba(244, 248, 251, 0.96) 94%,
+        var(--bg) 100%
+      );
+      transition: background 0.45s ease;
+    }
+    :root[data-theme="dark"] .hero-fade {
+      height: 118px;
+      background: linear-gradient(
+        180deg,
+        rgba(4, 9, 17, 0) 0%,
+        rgba(4, 9, 17, 0.32) 38%,
+        rgba(4, 9, 17, 0.78) 72%,
+        var(--bg) 100%
+      );
+    }
+    .hero-wave-edge {
+      position: absolute;
+      left: 0; right: 0; bottom: -1px;
+      height: 20px;
+      width: 100%;
+      z-index: 8;
+      pointer-events: none;
+      display: block;
+      opacity: 0.92;
+    }
+    :root[data-theme="dark"] .hero-wave-edge { height: 30px; opacity: 1; }
+    .hero-wave-edge path { fill: var(--bg); transition: fill 0.45s ease; }
+
+    /* Hero foreground content */
+    .hero-ui {
+      position: relative;
+      z-index: 10;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 12px 20px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .hero-topbar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #f0f8ff;
+      background: rgba(4, 16, 32, 0.36);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .hero-dot { width: 7px; height: 7px; border-radius: 999px; background: #38bdf8; }
+    .hero-btns { display: flex; align-items: center; gap: 8px; }
+    .hero-ctrl {
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      color: #ffffff;
+      background: rgba(4, 16, 32, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .hero-ctrl:hover { background: rgba(4, 16, 32, 0.62); }
+    .hero-title-block {
+      text-align: center;
+      margin-top: clamp(2px, 0.8vh, 8px);
+      padding: 0 8px;
+    }
+    .hero-title-block h1 {
+      margin: 0;
+      font-size: clamp(26px, 4.4vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.06;
+      color: #ffffff;
+      text-shadow: 0 2px 16px rgba(5, 18, 36, 0.56);
+    }
+    .hero-title-block p.subtitle {
+      margin: 6px auto 0;
+      max-width: 78ch;
+      font-size: clamp(12.5px, 1.5vw, 15px);
+      color: #eef6fd;
+      text-shadow: 0 1px 12px rgba(5, 18, 36, 0.52);
+    }
+    .hero-title-block p.credit {
+      margin: 5px 0 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: #ffe4b5;
+      text-shadow: 0 1px 10px rgba(5, 18, 36, 0.78);
+    }
+    :root[data-theme="dark"] .hero-title-block p.credit { color: #9ad5ff; }
+
+    /* ===== FLOATING CONTROL DOCK OVERLAPPING TRANSITION ===== */
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+    .dock-zone {
+      position: relative;
+      z-index: 12;
+      margin-top: -54px;
+      padding-bottom: 8px;
+    }
+    .dock {
+      background: var(--dock-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-float);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: background 0.4s ease, border-color 0.4s ease;
+    }
+    .dock-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+    }
+    .regions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      max-width: 100%;
+      padding: 2px 0;
+    }
+    .regions::-webkit-scrollbar { display: none; }
+    .reg-btn {
+      font: inherit;
+      flex: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: var(--chip-bg);
+      color: var(--chip-ink);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+    .reg-btn:hover { border-color: var(--border-strong); }
+    .reg-btn[aria-pressed="true"] {
+      background: var(--ocean);
+      color: var(--ocean-ink);
+      box-shadow: 0 4px 12px rgba(6, 60, 105, 0.22);
+    }
+    .cnt { font-size: 12px; opacity: 0.78; font-weight: 500; }
+
+    .mini-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .mini-stats strong { color: var(--ink); font-weight: 700; font-size: 14px; }
+    .mini-stats .sep { opacity: 0.35; }
+    .refresh-btn {
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 0.2s, opacity 0.2s;
+    }
+    .refresh-btn:hover { border-color: var(--border-strong); }
+    .refresh-btn[disabled] { opacity: 0.55; cursor: progress; }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .field-input, .field-select {
+      font: inherit;
+      font-size: 14px;
+      height: 42px;
+      width: 100%;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.18s, box-shadow 0.18s;
+    }
+    .field-input:focus, .field-select:focus {
+      border-color: var(--ocean);
+      box-shadow: 0 0 0 3px rgba(56, 168, 232, 0.2);
+    }
+
+    .subchips {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-top: 2px;
+    }
+    .subchips::-webkit-scrollbar { display: none; }
+    .sub-btn {
+      font: inherit;
+      flex: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      background: var(--chip-bg);
+      color: var(--chip-ink);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.16s ease;
+    }
+    .sub-btn:hover { border-color: var(--border-strong); }
+    .sub-btn[aria-pressed="true"] {
+      background: var(--chip-on);
+      color: var(--chip-on-ink);
+    }
+
+    /* ===== WAVE GRID JOB CARDS ===== */
+    .results-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 18px 0 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.4s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--border-strong);
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .company {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ocean);
+      line-height: 1.3;
+    }
+    .role {
+      margin: 3px 0 0;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+    .badge-new {
+      flex: none;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #0284c7;
+      color: #ffffff;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 7px;
+      white-space: nowrap;
+      background: var(--chip-bg);
+      color: var(--chip-ink);
+    }
+    .tag.psu { background: var(--psu-bg); color: var(--psu-ink); }
+    .tag.class { background: var(--info-bg); color: var(--info-ink); }
+    .tag.ok { background: var(--ok-bg); color: var(--ok-ink); }
+    .tag.warn { background: var(--warn-bg); color: var(--warn-ink); }
+    .tag.soon { background: #fee2e2; color: #b91c1c; }
+    :root[data-theme="dark"] .tag.soon { background: rgba(239,68,68,0.22); color: #fca5a5; }
+
+    .facts {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 3px 12px;
+      margin: 0;
+      font-size: 13px;
+    }
+    .facts dt { color: var(--muted); }
+    .facts dd { margin: 0; color: var(--ink-2); font-weight: 500; }
+
+    .jd {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card.open .jd { display: block; }
+    .toggle-jd {
+      font: inherit;
+      background: none;
+      border: 0;
+      padding: 0;
+      color: var(--ocean);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      width: fit-content;
+    }
+    .note {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 2px;
+    }
+    .actions {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+    }
+    .btn {
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      height: 40px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background 0.16s, border-color 0.16s, opacity 0.16s;
+    }
+    .btn-apply {
+      flex: 1 1 auto;
+      background: var(--ocean);
+      color: var(--ocean-ink);
+    }
+    .btn-apply:hover { background: var(--ocean-hover); }
+    .btn-copy {
+      flex: 0 0 auto;
+      padding: 0 14px;
+      background: var(--bg-soft);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-copy:hover { border-color: var(--border-strong); }
+
+    .empty {
+      grid-column: 1 / -1;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+    .empty h3 { margin: 0 0 6px; color: var(--ink); font-size: 17px; }
+    .empty button {
+      margin-top: 12px;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 0;
+      background: var(--ocean);
+      color: var(--ocean-ink);
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 48px;
+      border-top: 1px solid var(--border);
+      padding: 28px 0 46px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .foot-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    footer h3 { margin: 0 0 6px; font-size: 14px; color: var(--ink); }
+    footer p { margin: 0 0 8px; }
+    footer a { color: var(--ocean); font-weight: 600; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    #toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 600;
+      background: #062849;
+      color: #ffffff;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.28);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    #toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1020px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filters-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filters-grid #q { grid-column: 1 / -1; }
+    }
+    @media (max-width: 640px) {
+      .horizon-hero { height: 300px; }
+      .dock-zone { margin-top: -38px; }
+      .grid { grid-template-columns: 1fr; }
+      .foot-grid { grid-template-columns: 1fr; }
+      .horizon-ship { width: 98px; bottom: calc(44.5% - 9px); }
+      .hero-title-block p.subtitle { font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Photorealistic Animated Ocean Horizon Hero -->
+  <header id="hero" class="horizon-hero">
+    <div class="sky sky-day" aria-hidden="true"></div>
+    <div class="sky sky-night" aria-hidden="true">
+      <div id="stars" class="stars-layer"></div>
+    </div>
+
+    <div class="celestial" aria-hidden="true">
+      <div class="sun-group">
+        <div class="sun-bloom"></div>
+        <div class="sun-disc"></div>
+      </div>
+      <div class="moon-group">
+        <div class="moon-bloom"></div>
+        <div class="moon-disc"></div>
+      </div>
+    </div>
+
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div id="horizon-line" aria-hidden="true"></div>
+
+    <!-- Realistic Bulk / Cargo Carrier sitting IN the sea -->
+    <div class="horizon-ship" aria-hidden="true">
+      <svg class="ship-bob" viewBox="0 0 132 38" fill="none">
+        <ellipse cx="64" cy="31.8" rx="55" ry="2.6" fill="rgba(120,24,22,0.34)"/>
+        <path d="M9 30.2 Q36 31.2 64 30.2 T119 30.2" stroke="rgba(225,242,255,0.55)" stroke-width="0.9" fill="none"/>
+        <path d="M-26 30.2 Q-7 29.5 11 30.1 M-38 31.5 Q-14 31 9 31.2" stroke="rgba(240,248,255,0.48)" stroke-width="1" stroke-linecap="round"/>
+
+        <!-- Radar Mast -->
+        <line x1="27" y1="2.5" x2="27" y2="10.5" stroke="#dbeafe" stroke-width="0.95"/>
+        <line x1="23.5" y1="5.8" x2="30.5" y2="5.8" stroke="#f1f5f9" stroke-width="0.85"/>
+        <circle class="nav-blink" cx="27" cy="2.2" r="1.2" fill="#fde68a"/>
+
+        <!-- Funnel -->
+        <path d="M15.5 16.5 L17 8.5 H22.5 L23.5 16.5 Z" fill="#b91c1c" stroke="#1e293b" stroke-width="0.45"/>
+        <rect x="16.5" y="10.2" width="6.2" height="1.8" fill="#0f2540"/>
+        <rect x="16.9" y="8.5" width="5.6" height="1.2" fill="#0f172a"/>
+
+        <!-- White Aft Superstructure / Bridge -->
+        <path d="M12.5 22.8 V16 H32 L34 22.8 Z" fill="#f1f5f9" stroke="#475569" stroke-width="0.45"/>
+        <rect x="17.5" y="12.2" width="13.5" height="3.9" fill="#ffffff" stroke="#475569" stroke-width="0.4"/>
+        <rect x="19" y="10.9" width="11.2" height="1.4" fill="#e2e8f0" stroke="#475569" stroke-width="0.35"/>
+        <rect x="20.2" y="13.2" width="2.1" height="1.2" fill="#0f2942"/>
+        <rect x="23" y="13.2" width="2.1" height="1.2" fill="#0f2942"/>
+        <rect x="25.8" y="13.2" width="3.1" height="1.2" fill="#fde68a"/>
+        <rect x="15" y="17.8" width="1.7" height="1.05" fill="#fde68a" opacity="0.9"/>
+        <rect x="18.2" y="17.8" width="1.7" height="1.05" fill="#1e3a5f"/>
+        <rect x="21.4" y="17.8" width="1.7" height="1.05" fill="#fde68a" opacity="0.9"/>
+        <rect x="24.6" y="17.8" width="1.7" height="1.05" fill="#1e3a5f"/>
+        <rect x="27.8" y="17.8" width="1.7" height="1.05" fill="#fde68a" opacity="0.88"/>
+        <rect x="15" y="19.9" width="1.7" height="0.95" fill="#1e3a5f"/>
+        <rect x="21.4" y="19.9" width="1.7" height="0.95" fill="#1e3a5f"/>
+        <rect x="27.8" y="19.9" width="1.7" height="0.95" fill="#fde68a" opacity="0.75"/>
+
+        <!-- 4 Raised Corrugated Cargo Hatch Covers & Coamings -->
+        <rect x="37" y="20.6" width="15" height="2.2" fill="#f1f5f9" stroke="#334155" stroke-width="0.35"/>
+        <path d="M36.3 20.6 L38.2 18.8 H50.8 L52.7 20.6 Z" fill="#64748b" stroke="#1e293b" stroke-width="0.35"/>
+        <line x1="41" y1="18.9" x2="41" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="44.5" y1="18.9" x2="44.5" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="48" y1="18.9" x2="48" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+
+        <rect x="56" y="20.6" width="15" height="2.2" fill="#f1f5f9" stroke="#334155" stroke-width="0.35"/>
+        <path d="M55.3 20.6 L57.2 18.8 H69.8 L71.7 20.6 Z" fill="#475569" stroke="#1e293b" stroke-width="0.35"/>
+        <line x1="60" y1="18.9" x2="60" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="63.5" y1="18.9" x2="63.5" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="67" y1="18.9" x2="67" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+
+        <rect x="75" y="20.6" width="15" height="2.2" fill="#f1f5f9" stroke="#334155" stroke-width="0.35"/>
+        <path d="M74.3 20.6 L76.2 18.8 H88.8 L90.7 20.6 Z" fill="#64748b" stroke="#1e293b" stroke-width="0.35"/>
+        <line x1="79" y1="18.9" x2="79" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="82.5" y1="18.9" x2="82.5" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="86" y1="18.9" x2="86" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+
+        <rect x="94" y="20.6" width="14" height="2.2" fill="#f1f5f9" stroke="#334155" stroke-width="0.35"/>
+        <path d="M93.3 20.6 L95.1 18.8 H106.9 L108.7 20.6 Z" fill="#475569" stroke="#1e293b" stroke-width="0.35"/>
+        <line x1="98" y1="18.9" x2="98" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="101.5" y1="18.9" x2="101.5" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+        <line x1="104.8" y1="18.9" x2="104.8" y2="20.6" stroke="#cbd5e1" stroke-width="0.45"/>
+
+        <!-- 3 Deck Cranes -->
+        <g stroke="#e2e8f0" stroke-linecap="round" fill="none">
+          <rect x="53.1" y="16.2" width="1.8" height="6.6" fill="#f8fafc" stroke="#334155" stroke-width="0.3"/>
+          <line x1="54" y1="16.8" x2="67.5" y2="12.2" stroke-width="0.95"/>
+          <line x1="54" y1="16.2" x2="67.5" y2="12.2" stroke="#94a3b8" stroke-width="0.4"/>
+          <rect x="72.1" y="16.2" width="1.8" height="6.6" fill="#f8fafc" stroke="#334155" stroke-width="0.3"/>
+          <line x1="73" y1="16.8" x2="86.5" y2="12.2" stroke-width="0.95"/>
+          <line x1="73" y1="16.2" x2="86.5" y2="12.2" stroke="#94a3b8" stroke-width="0.4"/>
+          <rect x="91.1" y="16.2" width="1.8" height="6.6" fill="#f8fafc" stroke="#334155" stroke-width="0.3"/>
+          <line x1="92" y1="16.8" x2="105" y2="12.6" stroke-width="0.95"/>
+          <line x1="92" y1="16.2" x2="105" y2="12.6" stroke="#94a3b8" stroke-width="0.4"/>
+        </g>
+
+        <!-- Raised Forecastle & Foremast -->
+        <path d="M110.5 22.8 L112.5 20.4 H123.5 L122.2 22.8 Z" fill="#1e293b"/>
+        <line x1="115.5" y1="14" x2="115.5" y2="20.5" stroke="#e2e8f0" stroke-width="0.8"/>
+        <circle cx="115.5" cy="13.7" r="0.95" fill="#f8fafc"/>
+
+        <!-- Dark Upper Freeboard & Red Anti-Fouling Hull -->
+        <path d="M7.5 22.8 H123.5 L120.5 26.5 H8.8 Z" fill="#162230"/>
+        <path d="M7.5 22.8 H123.5" stroke="#f8fafc" stroke-width="0.75"/>
+        <circle cx="64" cy="25.2" r="0.7" stroke="#cbd5e1" stroke-width="0.3" fill="none"/>
+        <path d="M8.8 26.5 H120.5 L117.8 30.3 H11.2 C9.6 30.3 9 28.4 8.8 26.5 Z" fill="#c02c26"/>
+        <path d="M10.5 29.8 Q34 29.1 62 29.9 T118.4 29.6" stroke="rgba(232,244,255,0.68)" stroke-width="0.85" fill="none"/>
+        <path d="M118.2 29.8 Q122.8 27.6 126.2 29.8 Q121.6 31.1 116.5 30.4" fill="rgba(255,255,255,0.88)"/>
+      </svg>
+    </div>
+
+    <!-- Smooth Mist Fade + Gentle Wave Crest Transition -->
+    <div class="hero-fade" aria-hidden="true"></div>
+    <svg class="hero-wave-edge" viewBox="0 0 1440 32" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,16 C240,32 480,0 720,16 C960,32 1200,2 1440,18 L1440,32 L0,32 Z"/>
+    </svg>
+
+    <!-- Foreground Hero Controls & Title -->
+    <div class="hero-ui">
+      <div class="hero-topbar">
+        <span class="hero-pill"><span class="hero-dot"></span>Updated every morning · 7:45 AM IST</span>
+        <div class="hero-btns">
+          <button id="pause-btn" type="button" class="hero-ctrl">Pause</button>
+          <button id="mode-btn" type="button" class="hero-ctrl">☾ Night Mode</button>
+        </div>
+      </div>
+      <div class="hero-title-block">
+        <h1>Find Naval Architect Jobs</h1>
+        <p class="subtitle">Curated open roles in India and worldwide across ship design, class societies, PSUs, shipyards, and offshore.</p>
+        <p class="credit">By Abdul Manaf M N</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating Transition Dock (Region tabs + Filters + Category chips) -->
+  <section class="wrap dock-zone">
+    <div class="dock">
+      <div class="dock-top">
+        <div class="regions" id="region-tabs" role="tablist" aria-label="Filter by region"></div>
+        <div class="mini-stats">
+          <span><strong id="s-open">–</strong> open</span>
+          <span class="sep">|</span>
+          <span><strong id="s-psu">–</strong> PSU / Govt</span>
+          <span class="sep">|</span>
+          <span><strong id="s-new">–</strong> new</span>
+          <button id="refresh-btn" type="button" class="refresh-btn">↻ Refresh</button>
+        </div>
+      </div>
+
+      <div class="filters-grid">
+        <input id="q" class="field-input" type="search" placeholder="Search role, company, skill (e.g. stability, Maxsurf, DNV)…" aria-label="Search jobs" />
+        <select id="loc" class="field-select" aria-label="Location"><option value="">All cities</option></select>
+        <select id="exp" class="field-select" aria-label="Experience">
+          <option value="">All experience</option>
+          <option value="fresher">Fresher (0–1 yr)</option>
+          <option value="2yr">2 yrs (focus)</option>
+          <option value="3plus">3+ yrs</option>
+          <option value="senior">Senior (5+ yrs)</option>
+        </select>
+        <select id="field" class="field-select" aria-label="Field"><option value="">All fields</option></select>
+        <select id="sort" class="field-select" aria-label="Sort">
+          <option value="new">Newest first</option>
+          <option value="close">Closing soonest</option>
+          <option value="co">Company A–Z</option>
+        </select>
+      </div>
+
+      <div class="subchips" id="sub-tabs" role="toolbar" aria-label="Filter by category"></div>
+    </div>
+  </section>
+
+  <!-- Wave Grid Listings -->
+  <main class="wrap">
+    <div class="results-meta">
+      <span id="results-label">Loading open listings…</span>
+      <span id="updated-label"></span>
+    </div>
+    <div id="list" class="grid" aria-live="polite"></div>
+
+    <footer>
+      <div class="foot-grid">
+        <div>
+          <h3>Find Naval Architect Jobs</h3>
+          <p>A clean public job board focused on India first, plus the Gulf, Europe, Far East, and global maritime hubs. Dead or expired listings are automatically removed during daily verification.</p>
+          <p>Curated by <strong>Abdul Manaf M N</strong> · <a href="https://github.com/bububua-eng" target="_blank" rel="noopener">github.com/bububua-eng</a></p>
+        </div>
+        <div>
+          <h3>Link verification badges</h3>
+          <p><strong>Verified link</strong> — official company, class society, or university notice confirmed live.<br />
+             <strong>Job board</strong> — active third-party job listing (check the posting date before applying).<br />
+             <strong>Unverified</strong> — links that couldn't be confirmed automatically (often blocked for bots on LinkedIn, Naukri, Foundit, or Indeed). Open directly to verify.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const $ = id => document.getElementById(id);
+      const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const safeUrl = u => /^https:\/\//i.test(u || '') ? u : '';
+
+      const REGIONS = ['India', 'Gulf', 'Europe', 'Far East', 'Global / Other'];
+      const SUB_TABS = ['All', 'Newly added', 'Govt / PSU', 'Unverified', 'Classification Society', 'Consultancy', 'Company Sites', 'LinkedIn', 'Other Boards'];
+
+      let allJobs = [], updatedText = '';
+      let region = 'India', subTab = 'All';
+
+      // ===== Theme + Day/Night Ocean Hero Sync =====
+      const savedTheme = localStorage.getItem('naj_theme') || 'light';
+      let isNight = savedTheme === 'dark';
+      let nightBlend = isNight ? 1 : 0;
+      let paused = false;
+
+      function applyTheme(dark) {
+        isNight = dark;
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        localStorage.setItem('naj_theme', dark ? 'dark' : 'light');
+        $('mode-btn').textContent = dark ? '☀ Day Mode' : '☾ Night Mode';
+      }
+      applyTheme(isNight);
+
+      $('mode-btn').addEventListener('click', () => applyTheme(!isNight));
+      $('pause-btn').addEventListener('click', () => {
+        paused = !paused;
+        $('hero').classList.toggle('paused', paused);
+        $('pause-btn').textContent = paused ? 'Play' : 'Pause';
+      });
+
+      // Snow-like stars rising from horizon
+      const starsWrap = $('stars');
+      for (let i = 0; i < 48; i++) {
+        const s = document.createElement('span');
+        s.className = 'star-flake';
+        const sz = Math.random() < 0.25 ? 2.6 : 1.5 + Math.random() * 0.9;
+        s.style.width = sz + 'px';
+        s.style.height = sz + 'px';
+        s.style.left = (Math.random() * 98 + 1) + '%';
+        s.style.setProperty('--dur', (8 + Math.random() * 8) + 's');
+        s.style.setProperty('--delay', (-Math.random() * 14) + 's');
+        s.style.setProperty('--sway', ((Math.random() - 0.5) * 28).toFixed(1) + 'px');
+        s.style.setProperty('--maxA', (0.45 + Math.random() * 0.5).toFixed(2));
+        starsWrap.appendChild(s);
+      }
+
+      // Photorealistic sharp scanline sea animation
+      const canvas = $('sea');
+      const ctx = canvas.getContext('2d');
+      const imgDay = new Image();
+      const imgNight = new Image();
+      let loaded = 0;
+      const onLoad = () => { if (++loaded === 2) drawFrame(0); };
+      imgDay.onload = onLoad;
+      imgNight.onload = onLoad;
+      imgDay.src = 'assets/sea-day.jpg';
+      imgNight.src = 'assets/sea-night.jpg';
+
+      const glints = Array.from({ length: 82 }, () => ({
+        y: Math.random(),
+        spread: (Math.random() - 0.5) * 2,
+        w: 0.008 + Math.random() * 0.032,
+        speed: 1.0 + Math.random() * 2.4,
+        phase: Math.random() * Math.PI * 2
+      }));
+
+      function resizeCanvas() {
+        const rect = canvas.getBoundingClientRect();
+        const dpr = Math.min(2, window.devicePixelRatio || 1);
+        canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+        canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      function drawSeaSharp(img, alpha, cw, ch, time) {
+        if (alpha <= 0.01) return;
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        const iw = img.naturalWidth, ih = img.naturalHeight;
+        const padX = 12, srcW = iw - padX * 2;
+        const dpr = Math.min(2, window.devicePixelRatio || 1);
+        const step = Math.max(1, Math.round(1.5 * dpr));
+        for (let y = 0; y < ch; y += step) {
+          const p = y / ch;
+          const srcY = p * (ih - 2);
+          const srcH = Math.max(1, (step / ch) * ih);
+          const amp = 0.25 + Math.pow(p, 1.4) * 4.4;
+          const dx = Math.sin(p * 30 - time * 1.25) * amp + Math.sin(p * 13 + time * 0.78) * (amp * 0.45);
+          const sx = Math.max(0, Math.min(iw - srcW, padX + dx));
+          ctx.drawImage(img, sx, srcY, srcW, srcH, 0, y, cw, step + 0.5);
+        }
+        ctx.restore();
+      }
+
+      function drawGlints(cw, ch, time, nightMix) {
+        ctx.save();
+        const dpr = Math.min(2, window.devicePixelRatio || 1);
+        for (const g of glints) {
+          const p = g.y;
+          const coneHalf = 0.02 + Math.pow(p, 1.15) * 0.14;
+          const shimmer = 0.5 + 0.5 * Math.sin(time * g.speed + g.phase + p * 16);
+          const alpha = (0.1 + shimmer * 0.42) * (1 - p * 0.22);
+          const sway = Math.sin(p * 24 - time * 1.15) * (0.001 + p * 0.007);
+          const cx = 0.5 + g.spread * coneHalf * (0.55 + shimmer * 0.45) + sway;
+          const gw = g.w * (0.24 + p * 0.85) * cw;
+          const gh = Math.max(1, (0.7 + p * 1.1) * dpr);
+          const r = Math.round(255 - nightMix * 52);
+          const gr = Math.round(218 + nightMix * 12);
+          const b = Math.round(138 + nightMix * 117);
+          ctx.fillStyle = `rgba(${r},${gr},${b},${alpha.toFixed(3)})`;
+          ctx.fillRect(cx * cw - gw / 2, p * ch, gw, gh);
+        }
+        ctx.restore();
+      }
+
+      let t = 0;
+      function drawFrame(time) {
+        if (loaded < 2) return;
+        const cw = canvas.width, ch = canvas.height;
+        nightBlend += ((isNight ? 1 : 0) - nightBlend) * 0.055;
+        ctx.clearRect(0, 0, cw, ch);
+        drawSeaSharp(imgDay, 1 - nightBlend, cw, ch, time);
+        drawSeaSharp(imgNight, nightBlend, cw, ch, time);
+        drawGlints(cw, ch, time, nightBlend);
+        const mist = ctx.createLinearGradient(0, 0, 0, ch * 0.14);
+        mist.addColorStop(0, nightBlend > 0.5 ? `rgba(26,58,96,${(0.24 * nightBlend).toFixed(2)})` : `rgba(240,175,118,${(0.18 * (1 - nightBlend)).toFixed(2)})`);
+        mist.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = mist;
+        ctx.fillRect(0, 0, cw, ch * 0.14);
+      }
+
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let lastTs = performance.now();
+      function loop(ts) {
+        const dt = Math.min(0.05, (ts - lastTs) / 1000);
+        lastTs = ts;
+        if (!paused) t += dt;
+        drawFrame(t);
+        if (!reduced) requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+
+      // ===== Job Board Logic =====
+      const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+      const parseDay = s => {
+        if (!s || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return null;
+        const [y, m, d] = s.split('-').map(Number);
+        return new Date(y, m - 1, d);
+      };
+      const daysLeft = j => { const d = parseDay(j.last_date); return d ? Math.round((d - today()) / 864e5) : null; };
+      const fmt = s => { const d = parseDay(s); return d ? d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : (s || ''); };
+      const isNew = j => { const a = parseDay(j.added); return !!a && (today() - a) / 864e5 <= 3; };
+
+      const FIELDS_RX = [
+        ['Survey & class', /survey|plan approval|class|statutory|specialist|register|warranty|load line/i],
+        ['Offshore & subsea', /offshore|subsea|fpso|mooring|floating|rig\b|installation|jack-?up|wind/i],
+        ['Teaching & research', /professor|faculty|lecturer|research|project associate|scientist|jrf/i],
+        ['Defence & services', /navy|coast guard|commandant|naval constructor|defence/i],
+        ['Ship operations', /superintendent|fleet|ship management|operations|\bport\b|harbou?r/i],
+        ['Shipyard & production', /apprentice|trainee|production|planning|fabrication|outfitting|qa|qc|yard|repair|dry ?dock|estimat/i],
+        ['Design & analysis', /./]
+      ];
+      const fieldOf = j => j.field || FIELDS_RX.find(([, r]) => r.test(`${j.role} ${j.company_type || ''}`))[0];
+
+      function showToast(msg) {
+        const el = $('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(window.__toastT);
+        window.__toastT = setTimeout(() => el.classList.remove('show'), 1900);
+      }
+
+      function populateDropdowns() {
+        const regJobs = allJobs.filter(j => j.region === region);
+        const cities = [...new Set(regJobs.map(j => j.city_group).filter(Boolean))].sort();
+        const curLoc = $('loc').value;
+        $('loc').innerHTML = `<option value="">All cities (${cities.length})</option>` + cities.map(c => `<option value="${esc(c)}"${c === curLoc ? ' selected' : ''}>${esc(c)}</option>`).join('');
+        if (!cities.includes(curLoc)) $('loc').value = '';
+
+        const fields = [...new Set(allJobs.map(fieldOf))].sort();
+        const curField = $('field').value;
+        $('field').innerHTML = `<option value="">All fields</option>` + fields.map(f => `<option value="${esc(f)}"${f === curField ? ' selected' : ''}>${esc(f)}</option>`).join('');
+      }
+
+      function getFiltered() {
+        const q = $('q').value.trim().toLowerCase();
+        const loc = $('loc').value;
+        const ex = $('exp').value;
+        const fld = $('field').value;
+        const sort = $('sort').value;
+
+        const out = allJobs.filter(j => {
+          if (j.region !== region) return false;
+          if (subTab === 'Newly added' && !isNew(j)) return false;
+          if (subTab === 'Unverified' && j.link_status !== 'unverified') return false;
+          if (subTab !== 'All' && subTab !== 'Newly added' && subTab !== 'Unverified') {
+            if (j.link_status === 'unverified') return false;
+            if (j.type_bucket !== subTab) return false;
+          }
+          if (loc && j.city_group !== loc) return false;
+          if (fld && fieldOf(j) !== fld) return false;
+          if (ex && j.exp_bucket !== ex) return false;
+          if (q && !`${j.role} ${j.company} ${j.location} ${j.city_group} ${j.type_bucket} ${fieldOf(j)} ${j.qualification || ''} ${j.jd_text || ''}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        const key = j => (j.added || '0000-00-00') + (j.posted_date || '0000-00-00');
+        if (sort === 'new') out.sort((a, b) => key(b).localeCompare(key(a)));
+        if (sort === 'close') out.sort((a, b) => (daysLeft(a) ?? 9999) - (daysLeft(b) ?? 9999));
+        if (sort === 'co') out.sort((a, b) => String(a.company).localeCompare(String(b.company)));
+        return out;
+      }
+
+      function linkTag(j) {
+        if (j.link_status === 'verified') return '<span class="tag ok">Verified link</span>';
+        if (j.link_status === 'unverified') return '<span class="tag warn">Unverified</span>';
+        return '<span class="tag">Job board</span>';
+      }
+      function typeTag(t) {
+        if (t === 'Govt / PSU') return '<span class="tag psu">Govt / PSU</span>';
+        if (t === 'Classification Society') return '<span class="tag class">Classification Society</span>';
+        return `<span class="tag">${esc(t)}</span>`;
+      }
+
+      function renderCard(j) {
+        const dl = daysLeft(j);
+        const facts = [
+          ['Location', j.location || j.city_group],
+          ['Experience', j.exp_asked || 'Not stated'],
+          ['Field', fieldOf(j)],
+          ['Last date', j.last_date ? fmt(j.last_date) : ''],
+          ['Posted', !j.last_date ? (j.posted || '') : ''],
+          ['Qualification', j.qualification || '']
+        ].filter(r => r[1]).map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
+
+        return `
+          <article class="card" data-id="${esc(j.id)}">
+            <div class="card-head">
+              <div>
+                <div class="company">${esc(j.company)}</div>
+                <h2 class="role">${esc(j.role)}</h2>
+              </div>
+              ${isNew(j) ? '<span class="badge-new">New</span>' : ''}
+            </div>
+            <div class="tags">
+              ${typeTag(j.type_bucket)}
+              ${linkTag(j)}
+              ${dl !== null && dl <= 7 ? `<span class="tag soon">${dl <= 0 ? 'Closes today' : 'Closes in ' + dl + 'd'}</span>` : ''}
+            </div>
+            <dl class="facts">${facts}</dl>
+            ${j.jd_text ? `<p class="jd">${esc(j.jd_text)}</p><button class="toggle-jd" type="button" data-act="more">Show more</button>` : ''}
+            ${j.link_status === 'unverified' ? `<p class="note">Automated check couldn't confirm this link${j.verify_reason ? ' (' + esc(j.verify_reason) + ')' : ''} — open directly to verify.</p>` : ''}
+            ${j.notes ? `<p class="note">${esc(j.notes)}</p>` : ''}
+            <div class="actions">
+              <a class="btn btn-apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Open &amp; apply ↗</a>
+              <button class="btn btn-copy" type="button" data-act="copy">Copy details</button>
+            </div>
+          </article>
+        `;
+      }
+
+      function render() {
+        // Region tabs
+        $('region-tabs').innerHTML = REGIONS.map(r => {
+          const cnt = allJobs.filter(j => j.region === r).length;
+          return `<button type="button" class="reg-btn" data-region="${esc(r)}" aria-pressed="${r === region}">${esc(r)} <span class="cnt">${cnt}</span></button>`;
+        }).join('');
+
+        // Sub-category chips scoped to active region
+        const regJobs = allJobs.filter(j => j.region === region);
+        $('sub-tabs').innerHTML = SUB_TABS.map(s => {
+          let cnt = 0;
+          if (s === 'All') cnt = regJobs.length;
+          else if (s === 'Newly added') cnt = regJobs.filter(isNew).length;
+          else if (s === 'Unverified') cnt = regJobs.filter(j => j.link_status === 'unverified').length;
+          else cnt = regJobs.filter(j => j.link_status !== 'unverified' && j.type_bucket === s).length;
+          return `<button type="button" class="sub-btn" data-sub="${esc(s)}" aria-pressed="${s === subTab}">${esc(s)}${cnt ? ` <span class="cnt">${cnt}</span>` : ''}</button>`;
+        }).join('');
+
+        // Stats scoped to active region
+        $('s-open').textContent = regJobs.length;
+        $('s-psu').textContent = regJobs.filter(j => j.link_status !== 'unverified' && j.type_bucket === 'Govt / PSU').length;
+        $('s-new').textContent = regJobs.filter(isNew).length;
+
+        const filtered = getFiltered();
+        $('results-label').textContent = `${filtered.length} opening${filtered.length === 1 ? '' : 's'} shown in ${region}`;
+        $('updated-label').textContent = updatedText ? `Last updated ${updatedText}` : '';
+
+        if (!filtered.length) {
+          const msg = (region === 'Europe' || region === 'Global / Other')
+            ? `No verified ${region} listings right now — the daily 7:45 AM IST search monitors this region automatically.`
+            : 'No jobs match your current filters. Try clearing a filter or switching categories.';
+          $('list').innerHTML = `<div class="empty"><h3>No openings match</h3><p>${esc(msg)}</p><button type="button" id="reset-btn">Reset filters</button></div>`;
+          const rb = $('reset-btn');
+          if (rb) rb.onclick = () => {
+            subTab = 'All'; $('q').value = ''; $('loc').value = ''; $('exp').value = ''; $('field').value = '';
+            render();
+          };
+          return;
+        }
+        $('list').innerHTML = filtered.map(renderCard).join('');
+      }
+
+      async function loadJobs() {
+        const btn = $('refresh-btn');
+        btn.disabled = true;
+        try {
+          const res = await fetch('jobs.json?t=' + Date.now(), { cache: 'no-store' });
+          const data = await res.json();
+          allJobs = (data.jobs || []).filter(j => {
+            if (!j || !safeUrl(j.url)) return false;
+            const d = daysLeft(j);
+            return d === null || d >= 0;
+          });
+          updatedText = data.updated || '';
+          populateDropdowns();
+          render();
+        } catch (err) {
+          $('results-label').textContent = 'Could not load jobs.json — try Refresh.';
+        } finally {
+          btn.disabled = false;
+        }
+      }
+
+      // Events
+      $('region-tabs').addEventListener('click', e => {
+        const b = e.target.closest('[data-region]');
+        if (!b) return;
+        region = b.dataset.region;
+        subTab = 'All';
+        populateDropdowns();
+        render();
+      });
+      $('sub-tabs').addEventListener('click', e => {
+        const b = e.target.closest('[data-sub]');
+        if (!b) return;
+        subTab = b.dataset.sub;
+        render();
+      });
+      ['q', 'loc', 'exp', 'field', 'sort'].forEach(id => $(id).addEventListener('input', render));
+      $('refresh-btn').addEventListener('click', async () => {
+        await loadJobs();
+        showToast('Refreshed latest job list');
+      });
+      $('list').addEventListener('click', async e => {
+        const btn = e.target.closest('button[data-act]');
+        if (!btn) return;
+        const card = btn.closest('.card');
+        const id = card?.dataset.id;
+        const j = allJobs.find(x => x.id === id);
+        if (btn.dataset.act === 'more') {
+          card.classList.toggle('open');
+          btn.textContent = card.classList.contains('open') ? 'Show less' : 'Show more';
+        }
+        if (btn.dataset.act === 'copy' && j) {
+          const text = `${j.role} — ${j.company}\nLocation: ${j.location || j.city_group}\nExperience: ${j.exp_asked || 'Not stated'}\n${j.last_date ? 'Last date: ' + fmt(j.last_date) + '\n' : ''}${j.jd_text || ''}\nApply: ${j.url}`;
+          try {
+            await navigator.clipboard.writeText(text);
+            showToast('Job details copied!');
+          } catch {
+            showToast('Could not copy automatically');
+          }
+        }
+      });
+
+      loadJobs();
+    })();
+  </script>
+</body>
+</html>
