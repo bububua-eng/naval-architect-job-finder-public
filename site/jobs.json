@@ -1,9 +1,9 @@
 {
-  "updated": "30 Dec 2026",
+  "updated": "31 Dec 2026",
   "audit_summary": {
-    "checked_on": "2026-12-30",
-    "kept_count": 40,
-    "removed_expired": 0,
+    "checked_on": "2026-12-31",
+    "kept_count": 39,
+    "removed_expired": 1,
     "removed_dead": 0,
     "unverified_count": 18
   },
@@ -36,7 +36,7 @@
       "city_group": "All India",
       "exp_bucket": "fresher",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Naval Architect",
@@ -61,7 +61,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Marine Technical Superintendent",
@@ -85,7 +85,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "2yr",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Marine Surveyor (Ships in Service)",
@@ -109,7 +109,7 @@
       "city_group": "Singapore",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Junior Naval Architect (Fresher)",
@@ -135,7 +135,7 @@
       "city_group": "Bhilai / Raipur",
       "exp_bucket": "fresher",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Naval Architect",
@@ -158,7 +158,7 @@
       "city_group": "Kochi",
       "exp_bucket": "2yr",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Marine Engineer / Naval Architect (floating offshore)",
@@ -185,7 +185,7 @@
       "city_group": "Bengaluru",
       "exp_bucket": "3plus",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Marine & Coastal Engineer Level II",
@@ -212,7 +212,7 @@
       "exp_bucket": "2yr",
       "link_status": "unverified",
       "verify_reason": "URLError",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Naval Architect – Junior",
@@ -235,7 +235,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "2yr",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Associate Naval Architect",
@@ -260,31 +260,7 @@
       "city_group": "Chennai",
       "exp_bucket": "any",
       "link_status": "board",
-      "last_checked": "2026-12-30"
-    },
-    {
-      "role": "Offshore Installation Naval Analysis Architect",
-      "company": "Saipem (Abu Dhabi)",
-      "url": "https://energynews.pro/en/jobs/offshore-installation-naval-analysis-architect-saipem-47527",
-      "company_type": "Offshore EPC",
-      "category": "private",
-      "source": "Other boards",
-      "field": "Offshore & subsea",
-      "location": "Abu Dhabi, UAE",
-      "exp_asked": "5 yrs",
-      "qualification": "Master's in Naval Architecture",
-      "last_date": "2026-12-30",
-      "jd_text": "Mooring, lifting, transport and float-over analysis for offshore installation, with OrcaFlex, Offpipe and Mathcad.",
-      "notes": "Closing date reported by a search summary; jobs.saipem.com could not be opened.",
-      "verified": false,
-      "added": "2026-12-22",
-      "id": "saipem-abu-dhabi-offshore-installation-naval-analysis-archit-9702b",
-      "type_bucket": "Other Boards",
-      "region": "Gulf",
-      "city_group": "Abu Dhabi",
-      "exp_bucket": "senior",
-      "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Naval Architect Engineer",
@@ -309,7 +285,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "HTTP 500",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Project Assistant – Mooring Analysis of Floating Structure",
@@ -340,7 +316,7 @@
       "city_group": "Kharagpur",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "role": "Executive Trainee (Naval Architecture) 2026-27",
@@ -369,7 +345,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "HTTP 526"
     },
     {
@@ -395,7 +371,7 @@
       "city_group": "Goa",
       "exp_bucket": "2yr",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "category": "govt",
@@ -424,7 +400,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "category": "govt",
@@ -453,7 +429,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "category": "govt",
@@ -481,7 +457,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "any",
       "link_status": "board",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "category": "private",
@@ -507,7 +483,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "LinkedIn",
@@ -528,7 +504,7 @@
       "city_group": "Visakhapatnam",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "bot-protected"
     },
     {
@@ -551,7 +527,7 @@
       "exp_bucket": "senior",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "LinkedIn",
@@ -571,7 +547,7 @@
       "city_group": "Goa",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "bot-protected"
     },
     {
@@ -592,7 +568,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "bot-protected"
     },
     {
@@ -613,7 +589,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "bot-protected"
     },
     {
@@ -634,7 +610,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "bot-protected"
     },
     {
@@ -656,7 +632,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Naukri",
@@ -677,7 +653,7 @@
       "exp_bucket": "fresher",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Naukri",
@@ -698,7 +674,7 @@
       "exp_bucket": "2yr",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -718,7 +694,7 @@
       "city_group": "Kochi",
       "exp_bucket": "fresher",
       "link_status": "unverified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "verify_reason": "HTTP 403"
     },
     {
@@ -738,7 +714,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "3plus",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -757,7 +733,7 @@
       "city_group": "Bengaluru",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -778,7 +754,7 @@
       "exp_bucket": "senior",
       "link_status": "unverified",
       "verify_reason": "URLError",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -798,7 +774,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -817,7 +793,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -837,7 +813,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -856,7 +832,7 @@
       "city_group": "Bengaluru",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Company site",
@@ -875,7 +851,7 @@
       "city_group": "Singapore",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "notes": "Also open to Mumbai."
     },
     {
@@ -897,7 +873,7 @@
       "exp_bucket": "fresher",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Other boards",
@@ -918,7 +894,7 @@
       "exp_bucket": "2yr",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     },
     {
       "source": "Other boards",
@@ -940,7 +916,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2026-12-30"
+      "last_checked": "2026-12-31"
     }
   ]
 }
