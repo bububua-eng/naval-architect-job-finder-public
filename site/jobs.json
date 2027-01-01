@@ -1,10 +1,10 @@
 {
-  "updated": "1 Jan 2027",
+  "updated": "2 Jan 2027",
   "audit_summary": {
-    "checked_on": "2027-01-01",
-    "kept_count": 38,
+    "checked_on": "2027-01-02",
+    "kept_count": 34,
     "removed_expired": 1,
-    "removed_dead": 0,
+    "removed_dead": 3,
     "unverified_count": 18
   },
   "jobs": [
@@ -36,7 +36,7 @@
       "city_group": "All India",
       "exp_bucket": "fresher",
       "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Naval Architect",
@@ -61,31 +61,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
-    },
-    {
-      "role": "Marine Technical Superintendent",
-      "company": "Zamil Offshore Services",
-      "url": "https://getmereferred.com/job-listing/marine-technical-superintendent-zamil-offshore-services-company-mumbai-2-to-5-years-experience-f2b5c952-4aee-4f18-9a54-1375864dde93",
-      "company_type": "Offshore vessel operator",
-      "category": "private",
-      "source": "Other boards",
-      "field": "Ship operations",
-      "location": "Navi Mumbai, Maharashtra",
-      "exp_asked": "2–5 yrs",
-      "qualification": "Marine Engineering, Naval Architecture or related",
-      "posted": "12/02/2026",
-      "jd_text": "Technical superintendent for an offshore support vessel fleet. Naval architecture graduates are explicitly eligible.",
-      "notes": "The date '12/02/2026' may mean 12 Feb (probably closed) or 2 Dec 2026.",
-      "verified": false,
-      "added": "2026-12-22",
-      "id": "zamil-offshore-services-marine-technical-superintendent-b1531",
-      "type_bucket": "Other Boards",
-      "region": "India",
-      "city_group": "Mumbai & Navi Mumbai",
-      "exp_bucket": "2yr",
-      "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Marine Surveyor (Ships in Service)",
@@ -109,7 +85,7 @@
       "city_group": "Singapore",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Junior Naval Architect (Fresher)",
@@ -135,30 +111,7 @@
       "city_group": "Bhilai / Raipur",
       "exp_bucket": "fresher",
       "link_status": "board",
-      "last_checked": "2027-01-01"
-    },
-    {
-      "role": "Naval Architect",
-      "company": "Admaren Tech",
-      "url": "https://getmereferred.com/job-listing/naval-architect-admaren-tech-private-limited-kochi-2-to-5-years-experience-b68805ee-ce1a-4786-b690-3929e53a0737",
-      "company_type": "Marine software / ship design",
-      "category": "private",
-      "source": "Other boards",
-      "field": "Design & analysis",
-      "location": "Kochi, Kerala",
-      "exp_asked": "2–5 yrs",
-      "qualification": "Naval Architecture degree",
-      "jd_text": "Hydrostatic and stability calculations and ship design support for Admaren's engineering and software projects.",
-      "notes": "No posting date seen.",
-      "verified": false,
-      "added": "2026-12-22",
-      "id": "admaren-tech-naval-architect-9060b",
-      "type_bucket": "Other Boards",
-      "region": "India",
-      "city_group": "Kochi",
-      "exp_bucket": "2yr",
-      "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Marine Engineer / Naval Architect (floating offshore)",
@@ -185,7 +138,7 @@
       "city_group": "Bengaluru",
       "exp_bucket": "3plus",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Marine & Coastal Engineer Level II",
@@ -212,30 +165,7 @@
       "exp_bucket": "2yr",
       "link_status": "unverified",
       "verify_reason": "URLError",
-      "last_checked": "2027-01-01"
-    },
-    {
-      "role": "Naval Architect – Junior",
-      "company": "Broadside Marine",
-      "url": "https://getmereferred.com/job-listing/naval-architect-junior-broadside-marine-pvt-ltd-mumbai-to-3-years-experience-809611b2-8d07-4c77-890d-a8094766809d",
-      "company_type": "Marine design consultancy",
-      "category": "private",
-      "source": "Other boards",
-      "field": "Design & analysis",
-      "location": "Navi Mumbai, Maharashtra",
-      "exp_asked": "0–3 yrs",
-      "qualification": "Naval Architecture degree",
-      "jd_text": "Naval architecture calculations, structural analysis and design support.",
-      "notes": "No posting date seen.",
-      "verified": false,
-      "added": "2026-12-22",
-      "id": "broadside-marine-naval-architect-junior-526a8",
-      "type_bucket": "Consultancy",
-      "region": "India",
-      "city_group": "Mumbai & Navi Mumbai",
-      "exp_bucket": "2yr",
-      "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Associate Naval Architect",
@@ -260,7 +190,7 @@
       "city_group": "Chennai",
       "exp_bucket": "any",
       "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Naval Architect Engineer",
@@ -285,38 +215,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "HTTP 500",
-      "last_checked": "2027-01-01"
-    },
-    {
-      "role": "Project Assistant – Mooring Analysis of Floating Structure",
-      "company": "IIT Kharagpur, Dept of Ocean Engg & Naval Architecture",
-      "url": "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm",
-      "company_type": "Academic (sponsored project)",
-      "category": "govt",
-      "field": "Teaching & research",
-      "location": "Kharagpur, West Bengal",
-      "exp_asked": "Not stated (temporary project post)",
-      "qualification": "Engineering graduate (sources differ; check the advert)",
-      "salary": "Up to ₹30,000/month",
-      "posted": "18 Dec 2026",
-      "posted_date": "2026-12-18",
-      "last_date": "2027-01-01",
-      "jd_text": "One temporary project post on mooring analysis of a floating structure, sponsored by Quantsolar Technologies. Advt no. IIT/SRIC/C/MALS/2026/101. Apply online through the SRIC temporary-jobs portal, quoting the advert number.",
-      "notes": "Details and last date come from aggregators; confirm eligibility in the official advert.",
-      "alternates": [
-        "https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-pa-recruitment-2026-3091921",
-        "https://www.mysarkarinaukri.com/find/indian-institute-technology-kharagpur-jobs/173263"
-      ],
-      "source": "Govt / PSU",
-      "verified": false,
-      "added": "2026-12-22",
-      "id": "iit-kharagpur-dept-of-ocean-engg-naval-architecture-project-aa808",
-      "type_bucket": "Govt / PSU",
-      "region": "India",
-      "city_group": "Kharagpur",
-      "exp_bucket": "any",
-      "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "role": "Executive Trainee (Naval Architecture) 2026-27",
@@ -345,7 +244,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "HTTP 526"
     },
     {
@@ -371,7 +270,7 @@
       "city_group": "Goa",
       "exp_bucket": "2yr",
       "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "category": "govt",
@@ -400,7 +299,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "board",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "category": "govt",
@@ -429,7 +328,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "category": "private",
@@ -455,7 +354,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "LinkedIn",
@@ -476,7 +375,7 @@
       "city_group": "Visakhapatnam",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "bot-protected"
     },
     {
@@ -499,7 +398,7 @@
       "exp_bucket": "senior",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "LinkedIn",
@@ -519,7 +418,7 @@
       "city_group": "Goa",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "bot-protected"
     },
     {
@@ -540,7 +439,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "bot-protected"
     },
     {
@@ -561,7 +460,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "bot-protected"
     },
     {
@@ -582,7 +481,7 @@
       "city_group": "Kochi",
       "exp_bucket": "any",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "bot-protected"
     },
     {
@@ -604,7 +503,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Naukri",
@@ -625,7 +524,7 @@
       "exp_bucket": "fresher",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Naukri",
@@ -646,7 +545,7 @@
       "exp_bucket": "2yr",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -666,7 +565,7 @@
       "city_group": "Kochi",
       "exp_bucket": "fresher",
       "link_status": "unverified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "verify_reason": "HTTP 403"
     },
     {
@@ -686,7 +585,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "3plus",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -705,7 +604,7 @@
       "city_group": "Bengaluru",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -726,7 +625,7 @@
       "exp_bucket": "senior",
       "link_status": "unverified",
       "verify_reason": "URLError",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -746,7 +645,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -765,7 +664,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -785,7 +684,7 @@
       "city_group": "Mumbai & Navi Mumbai",
       "exp_bucket": "fresher",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -804,7 +703,7 @@
       "city_group": "Bengaluru",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Company site",
@@ -823,7 +722,7 @@
       "city_group": "Singapore",
       "exp_bucket": "any",
       "link_status": "verified",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "notes": "Also open to Mumbai."
     },
     {
@@ -845,7 +744,7 @@
       "exp_bucket": "fresher",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Other boards",
@@ -866,7 +765,7 @@
       "exp_bucket": "2yr",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     },
     {
       "source": "Other boards",
@@ -888,7 +787,7 @@
       "exp_bucket": "any",
       "link_status": "unverified",
       "verify_reason": "bot-protected",
-      "last_checked": "2027-01-01"
+      "last_checked": "2027-01-02"
     }
   ]
 }
